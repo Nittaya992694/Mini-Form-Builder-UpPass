@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Theme variables */
+:root {
+  --primary: #2563eb;
+  --accent: #06b6d4;
+  --bg: #f8fafc;
+  --text: #0f172a;
+}
+
+/* Focus ring utility */
+.focus-ring {
+  outline: 2px solid rgba(37, 99, 235, 0.6);
+  outline-offset: 2px;
+}

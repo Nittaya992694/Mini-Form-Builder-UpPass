@@ -1,0 +1,8 @@
+{
+  "name": "UpPass Form Renderer",
+  "short_name": "UpPass",
+  "start_url": "/",
+  "display": "minimal-ui",
+  "background_color": "#ffffff",
+  "theme_color": "#2563eb"
+}

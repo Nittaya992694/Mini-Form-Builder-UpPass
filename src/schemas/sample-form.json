@@ -1,0 +1,68 @@
+{
+  "id": "leave_form",
+  "title": "ใบลา (Leave Request)",
+  "description": "ฟอร์มใบลาสำหรับพนักงาน ใช้ทดสอบ dynamic schema rendering.",
+  "items": {
+    "full_name": {
+      "name": "full_name",
+      "display": {
+        "label": "ชื่อ-นามสกุล",
+        "placeholder": "กรอกชื่อเต็มของคุณ"
+      },
+      "rule": "required",
+      "props": {
+        "maxlength": 280
+      },
+      "builder": {
+        "type": "simple_input"
+      },
+      "layout": "Normal",
+      "type": "Text"
+    },
+    "duration": {
+      "name": "duration",
+      "display": {
+        "label": "ประเภทการลา",
+        "placeholder": "เลือกประเภทการลา"
+      },
+      "enum": [
+        {
+          "label": "ครึ่งวัน",
+          "value": "half"
+        },
+        {
+          "label": "เต็มวัน",
+          "value": "full"
+        }
+      ],
+      "rule": "required",
+      "builder": {
+        "type": "simple_choice"
+      },
+      "layout": "Normal",
+      "type": "Radio"
+    },
+    "days": {
+      "name": "days",
+      "display": {
+        "label": "จำนวนวันที่ลา"
+      },
+      "prefill": {
+        "value": 1
+      },
+      "value_constraints": {
+        "maximum": 30,
+        "allow_decimal": 0
+      },
+      "visible": {
+        "duration": "required|is:full"
+      },
+      "builder": {
+        "type": "simple_input"
+      },
+      "layout": "Normal",
+      "type": "Number"
+    }
+  },
+  "createdAt": "2025-01-01T00:00:00.000Z"
+}
